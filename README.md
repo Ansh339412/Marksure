@@ -2,7 +2,7 @@
 
 ### Academic Records Integrity & Verification Platform
 
-**Every result has a history. Every change has proof.**
+**Every result has a history. Every change has proof.** 
 
 MarkSure is an academic results publishing and verification platform built to make published records independently verifiable and unauthorized changes detectable. It combines SHA-256 hashing, a domain-separated Merkle tree, Ed25519 digital signatures, QR-based verification and a dual-approval correction workflow.
 
